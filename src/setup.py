@@ -17,9 +17,9 @@ setup(
     description="Event Driven Programming framework.",
     long_description=get_file_conts("../README.md"),
     long_description_content_type="text/markdown",
-    url="http://github.com/heizelnut/effekt",
+    url="http://github.com/monolix/effekt",
     author="Monolix",
-    author_email="git@heiz.cc",
+    author_email="monolix.team@gmail.com",
     license="MIT",
     packages=["effekt"]
     zip_safe=False
