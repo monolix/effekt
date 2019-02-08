@@ -1,4 +1,4 @@
-# Copyright (c) 2019 heizelnut
+# Copyright (c) 2019 Monolix
 # 
 # This software is released under the MIT License.
 # https://opensource.org/licenses/MIT
@@ -18,7 +18,7 @@ setup(
     long_description=get_file_conts("../README.md"),
     long_description_content_type="text/markdown",
     url="http://github.com/heizelnut/effekt",
-    author="heizelnut",
+    author="Monolix",
     author_email="git@heiz.cc",
     license="MIT",
     packages=["effekt"]
